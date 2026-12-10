@@ -381,7 +381,7 @@ class Libro(models.Model):
         string='Disponible',
         default=True
     )
-```
+``` 
 
 ---
 
@@ -453,13 +453,13 @@ Los alumnos suelen ver esto por primera vez.
 
 Es importante explicar:
 
-No hacemos
+No hacemos:
 
 ```Sql
 CREATE TABLE libro
 ```
 
-Porque Odoo usa un ORM.
+Porque Odoo usa un ORM(Object Relational Mapping).
 
 Nosotros declaramos:
 
