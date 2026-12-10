@@ -1,0 +1,14 @@
+<record id="action_libro"
+        model="ir.actions.act_window">
+
+    <field name="name">Libros</field>
+
+    <field name="res_model">
+        biblioteca.libro
+    </field>
+
+    <field name="view_mode">
+        list,form
+    </field>
+
+</record>

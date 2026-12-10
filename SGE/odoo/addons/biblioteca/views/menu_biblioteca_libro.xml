@@ -1,0 +1,5 @@
+<menuitem
+    id="menu_biblioteca_libro"
+    name="Libros"
+    parent="menu_biblioteca_root"
+    action="action_libro"/>

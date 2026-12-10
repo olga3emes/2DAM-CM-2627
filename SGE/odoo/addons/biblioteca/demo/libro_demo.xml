@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="libro_demo_1" model="biblioteca.libro">
+            <field name="titulo">Don Quijote de la Mancha</field>
+            <field name="autor">Miguel de Cervantes</field>
+            <field name="paginas">863</field>
+            <field name="disponible" eval="True"/>
+        </record>
+
+        <record id="libro_demo_2" model="biblioteca.libro">
+            <field name="titulo">1984</field>
+            <field name="autor">George Orwell</field>
+            <field name="paginas">328</field>
+            <field name="disponible" eval="True"/>
+        </record>
+
+    </data>
+</odoo>
