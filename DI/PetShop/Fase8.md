@@ -156,8 +156,6 @@ await for (
 }
 ```
 
----
-AQUÍ--------------------------
 
 # Paso 9. Simular ventas en tiempo real
 
