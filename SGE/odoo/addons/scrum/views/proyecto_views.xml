@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_scrum_proyecto_list" model="ir.ui.view">
+    <field name="name">scrum.proyecto.list</field>
+    <field name="model">scrum.proyecto</field>
+    <field name="arch" type="xml">
+        <list>
+            <field name="nombre"></field>
+            <field name="descripcion"></field>
+            <field name="fecha_inicio"></field>
+            <field name="fecha_fin"></field>
+            <field name="total_sprints"></field>
+        </list>
+    </field>
+</record>
+
+    <!-- FORM CREAR PROYECTO-->
+    <!-- llamar ventana padre-->
+</odoo>

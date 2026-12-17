@@ -1,2 +1,5 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_biblioteca_libro,biblioteca.libro,model_biblioteca_libro,,1,1,1,1
+access_scrum_proyecto,scum.proyecto,model_scrum_proyecto,base.group_user,1,1,1,1
+access_scrum_sprint,scum.sprint,model_scrum_sprint,base.group_user,1,1,1,1
+access_scrum_tarea,scum.tarea,model_scrum_tarea,base.group_user,1,1,1,1
+access_scrum_historia,scum.historia,model_scrum_historia,base.group_user,1,1,1,1
