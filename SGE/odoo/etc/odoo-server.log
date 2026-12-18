@@ -6873,3 +6873,98 @@ View error context:
 2026-12-17 18:43:13,206 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
 2026-12-17 18:43:13,221 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
 2026-12-17 18:43:13,230 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-17 19:43:17,203 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-17 19:43:17,282 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.08s) 
+2026-12-17 19:43:17,291 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-17 19:43:17,303 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-17 19:43:17,309 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-17 20:43:20,781 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-17 20:43:20,834 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.05s) 
+2026-12-17 20:43:20,840 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-17 20:43:20,849 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-17 20:43:20,855 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.01s) 
+2026-12-17 21:53:35,440 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-17 21:53:35,507 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.07s) 
+2026-12-17 21:53:35,535 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-17 21:53:35,546 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-17 21:53:35,552 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-17 23:02:25,095 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-17 23:02:25,151 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-17 23:02:25,174 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-17 23:02:25,183 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-17 23:02:25,188 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.01s) 
+2026-12-18 00:11:13,749 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 00:11:13,800 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.05s) 
+2026-12-18 00:11:13,823 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 00:11:13,831 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 00:11:13,837 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.01s) 
+2026-12-18 01:19:27,625 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 01:19:27,680 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.05s) 
+2026-12-18 01:19:27,703 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 01:19:27,714 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 01:19:27,720 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 02:27:55,740 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 02:27:55,798 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 02:27:55,822 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 02:27:55,831 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 02:27:55,837 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 03:36:31,175 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 03:36:31,235 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 03:36:31,258 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 03:36:31,268 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 03:36:31,274 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 04:45:03,026 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 04:45:03,081 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 04:45:03,103 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 04:45:03,113 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 04:45:03,118 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.01s) 
+2026-12-18 05:48:23,219 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 05:48:23,272 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.05s) 
+2026-12-18 05:48:23,296 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 05:48:23,306 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 05:48:23,312 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 06:56:34,441 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 06:56:34,494 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.05s) 
+2026-12-18 06:56:34,516 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 06:56:34,525 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 06:56:34,530 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.01s) 
+2026-12-18 08:04:46,919 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 08:04:46,976 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 08:04:46,999 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 08:04:47,010 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 08:04:47,015 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 08:43:30,107 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 08:43:30,171 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 08:43:30,178 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 08:43:30,188 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 08:43:30,194 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 09:43:33,194 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 09:43:33,248 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.05s) 
+2026-12-18 09:43:33,254 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 09:43:33,263 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 09:43:33,269 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 10:43:31,529 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 10:43:31,588 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 10:43:31,614 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 10:43:31,624 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 10:43:31,630 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 11:51:44,840 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 11:51:44,895 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 11:51:44,918 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 11:51:44,927 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 11:51:44,934 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 13:00:15,145 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 13:00:15,213 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.07s) 
+2026-12-18 13:00:15,241 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 13:00:15,253 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 13:00:15,260 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
+2026-12-18 13:43:10,638 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 13:43:10,695 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 13:43:10,720 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 13:43:10,801 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 13:43:10,807 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.09s) 
+2026-12-18 14:43:44,214 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) starting 
+2026-12-18 14:43:44,274 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Notification: Notify scheduled messages' (8) fully done (#loop 1; done 0; remaining 0; duration 0.06s) 
+2026-12-18 14:43:44,299 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) starting 
+2026-12-18 14:43:44,309 1 INFO odoo odoo.addons.mail.models.mail_mail: Processing email queue with send limit of '1000' 
+2026-12-18 14:43:44,315 1 INFO odoo odoo.addons.base.models.ir_cron: Job 'Mail: Email Queue Manager' (3) fully done (#loop 1; done 0; remaining 0; duration 0.02s) 
