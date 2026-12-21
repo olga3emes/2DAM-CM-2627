@@ -25,6 +25,8 @@ VPC: "Redes - como si me creo una red privada en mi ordenador". Amazon Virtual P
 
 IAM: "Usuarios y permisos - como si me creo un usuario en mi ordenador". AWS Identity and Access Management (IAM) permite a los usuarios gestionar el acceso a los servicios y recursos de AWS de manera segura, mediante la creación de usuarios, grupos y políticas de permisos.
 
+KMS: "Gestión de claves - como si me creo un gestor de claves en mi ordenador". AWS Key Management Service (KMS) es un servicio que permite a los usuarios crear y controlar claves de cifrado utilizadas para proteger sus datos en la nube.
+
 CloudWatch: "Monitorización - como si me creo un monitor de recursos en mi ordenador". Amazon CloudWatch es un servicio de monitoreo y observabilidad que proporciona datos y conocimientos sobre los recursos de AWS, aplicaciones y servicios, permitiendo a los usuarios recopilar y rastrear métricas, logs y eventos.
 
 CloudTrail: """"LOGS"""" -Auditoría - como si me creo un registro de auditoría en mi ordenador". AWS CloudTrail es un servicio que permite a los usuarios registrar y supervisar la actividad de la cuenta de AWS, proporcionando un historial de eventos y acciones realizadas en los recursos de AWS para fines de auditoría y cumplimiento.
